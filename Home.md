@@ -63,6 +63,22 @@ As an example of how to use this operation consider a situation in which you wan
 
 ![ImportAnnotatedFragmentOperation](https://raw.githubusercontent.com/digicademy/ImportMoreXtension/main/screenshots/ImportAnnotatedFragmentOperation.png)
 
+### ImportAttributeOperation
+_org.adwmainz.da.extensions.importmore.operations.ImportAttributeOperation_ (added in **1.1.0**)
+
+Extends the built-in **ChangeAttributeOperation** by adding the possibility to fetch parts of the attribute value from an external resource and adds the following arguments (while removing the arguments `removeIfEmpty` and `value`):
+
+| Argument         | Description             |
+|:-----------------|:------------------------|
+| resourceLocation | The URL of the external resource containing the original elements. (You may use [AskMoreAnnotations](https://github.com/digicademy/AskMoreXtension/wiki#askmoreannotations) here.) |
+| requestedElementLocation | An XPath expression identifying elements in the external resource that should be compared to the ones in the Document currently opened in the Author Mode. |
+| namespacePrefixes | The namespace prefixes used in `requestedElementLocation`, `fragment` and/or `selectableNameExpression`, separated by new lines. (This list must contain as many values as the following one!) |
+| namespaceURIs | The namespace URIs used in `requestedElementLocation`, `fragment` and/or `selectableNameExpression`, separated by new lines. (This list must contain as many values as the preceding one!) |
+| dialogTitle | The title of the generated dialog. (defaults to _Import elements_) |
+| selectableNameExpression | An XPath expression relative to the result(s) of `requestedElementLocation` that should be used to create selectable options in the generated dialog. |
+| selectionLabel | The text that should displayed next to the selection. (defaults to _Choose element_) |
+| valueExpression | An XPath expression relative to the result(s) of `requestedElementLocation` that should be used to create the new value of the attribute to be edited from the selected option. |
+
 ### ImportElementsOperation
 _org.adwmainz.da.extensions.importmore.operations.ImportElementsOperation_
 

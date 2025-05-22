@@ -3,6 +3,8 @@
 ## ImportAnnotations
  Annotations following the scheme `$$IMPORT( some-xpath )$$` where `some-xpath` denotes an XPath expression relative to the result(s) of `requestedElementLocation` may be used in various params of the following custom AuthorOperations.
 
+As of version 1.2.0 you could add a flag to not only import the text but also XML structure by following the scheme `$$IMPORT( some-xpath )!XML$$`
+
 ## AuthorOperations
 This software package consists of the following six operations that allow you to import parts of an external XML resource. Please note that you will need to use the file URI scheme if the resource is a local file. Please find notes on how to create your own custom action(s) from one of these Java operations in the [official documentation of the Actions Subtab](https://www.oxygenxml.com/doc/versions/19.1/ug-editor/topics/the-actions-sub-tab.html).
 
